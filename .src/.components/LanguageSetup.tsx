@@ -1,4 +1,4 @@
- import { LANGUAGES, t } from "@/lib/translations";
+import { LANGUAGES, t } from "@/lib/translations";
 import { useDutyMachine } from "@/lib/useDutyMachine";
 
 interface Props {
